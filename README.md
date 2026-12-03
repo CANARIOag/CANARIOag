@@ -2,10 +2,17 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Alejandro%20Gabba&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Full%20Stack%20Developer%20·%20%F0%9F%87%A6%F0%9F%87%B7&descAlignY=56&descSize=16" width="100%" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Alejandro%20Gabba&fontSize=46&fontColor=ffffff&animation=fadeIn&fontAlignY=34&desc=Desarrollador%20Python%20·%20Sistemas%20de%20gestión%20(ERP)%20·%20%F0%9F%87%A6%F0%9F%87%B7&descAlignY=56&descSize=16" width="100%" alt="header" />
 
 # Hola, soy Alejandro 👋
-### Desarrollador Full Stack · Argentina 🇦🇷
+### Desarrollador Python · Sistemas de gestión (ERP) · Luján, Argentina 🇦🇷
+
+**🟢 Disponible para trabajar · remoto · full-time**
+
+[![Email](https://img.shields.io/badge/agabba72@gmail.com-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:agabba72@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-alejandro--gabba-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/alejandro-gabba/)
+[![Portfolio](https://img.shields.io/badge/Portafolio-MSN%2FXP-1f57a0?style=for-the-badge&logo=githubpages&logoColor=white)](https://canarioag.github.io/portafolio/)
+[![CV](https://img.shields.io/badge/CV-PDF-e8a42e?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://canarioag.github.io/portafolio/assets/cv/Alejandro_Gabba_CV.pdf)
 
 </div>
 
@@ -13,26 +20,22 @@
 
 ## Un poco sobre mí
 
-Soy Alejandro, vivo en Argentina y hago sistemas dedicados desde hace algunos años.
-Trabajo principalmente en **sistemas empresariales**: ERPs que reemplazan procesos
-manuales.
+Desarrollo **sistemas de gestión para empresas**: ERPs que reemplazan planillas y procesos manuales.
+Hice desde cero **CANARYTEX**, un ERP para distribuidoras textiles que hoy usan empresas todos los días:
+lo relevo, lo programo, lo instalo y doy soporte a los usuarios.
 
-Dedico gran parte de mi tiempo a construir herramientas que digitalicen eso y lo dejen sin excusas.
+Estudio **Análisis de Sistemas** (ISFT N° 189) y me gusta el código mantenible, las bases de datos bien
+modeladas y los detalles que hacen que un sistema se sienta cómodo de usar.
 
 ## Lo que sé hacer
 
 ```python
-# stack por defecto
-backend  = ["Python", "FastAPI", "PostgreSQL", "SQL Server", "Alembic", "pyodbc"]
+backend  = ["Python", "FastAPI", "SQLAlchemy", "Alembic", "PostgreSQL", "SQL Server"]
 frontend = ["HTML", "CSS", "JavaScript", "Bootstrap", "Chart.js"]
-tools    = ["Git", "APScheduler", "Pillow", "Evolution API (WhatsApp)", "Docker (en camino)"]
-idiomas  = {"Python": "fuerte", "PHP": "cómodo", "JavaScript": "cómodo", "SQL": "fuerte"}
+tools    = ["Git", "Linux (VPS)", "APScheduler", "Pillow", "WhatsApp API (Evolution)", "OpenAI API"]
+basico   = ["MySQL", "MongoDB", "PHP", "C#", "Java", "Delphi", "React", "Angular", "React Native"]
 enfoque  = "backend robusto + frontend funcional, sin over-engineering"
 ```
-
-No me vendas con ecosistemas porque los aprendo rápido: si tu negocio necesita algo,
-lo aprendo y lo hago andar. Lo que más valoro es el código mantenible y los detalles
-que hacen que el software se sienta vivo.
 
 ## Proyectos
 
@@ -41,15 +44,17 @@ que hacen que el software se sienta vivo.
 <td width="55%">
 
 ### 📦 ERP CANARYTEX
-El sistema más grande que construí y mantengo: un **ERP para una textil**.
+El sistema más grande que construí y mantengo: un **ERP para empresas textiles**, en producción.
 
 - Backend **FastAPI + PostgreSQL** con Alembic, JWT y rate limiting
-- Inventario físico con **trazabilidad FIFO por unidad** (cada metro de tela es identificable)
-- Pedidos, remitos digitales (PDF con Pillow), facturación, cuentas corrientes
-- Integración **WhatsApp** (Evolution API): avisa a clientes con pedidos por vencer
-- Scheduler: backups automáticos diarios + liberación de pedidos vencidos cada hora
-- Frontend dark/gold con Chart.js, Three.js, Bootstrap
-- Auditoría, reportes, alertas, FIFO de stock, RR.HH.
+- **Stock por rollo** con trazabilidad FIFO (artículo, color, partida, peso/metros)
+- Pedidos que reservan rollos, remitos y rótulos, cuentas corrientes, caja en pesos y dólares
+- Integración **WhatsApp** con agente de IA y avisos automáticos a clientes
+- Importación de listas de precios desde **PDF y Excel**
+- Scheduler: backups diarios y tareas programadas en un servidor Linux
+- Reportes de ventas, margen y stock
+
+🔎 [Ver demo y capturas](https://github.com/CANARIOag/canarytex-demo) · *el código es privado*
 
 `FastAPI` `PostgreSQL` `Alembic` `APScheduler` `WhatsApp API`
 
@@ -62,7 +67,7 @@ Mi carta de presentación, estilo MSN Messenger + Windows XP.
 - **Pantalla de boot de XP** → **login de MSN** → escritorio con taskbar
 - Ventanas arrastrables, minimizables, redimensionables
 - Chats por proyecto con efecto "typing"
-- **Mini-demo interactiva del ERP** embebida (incluye remito de muestra)
+- **Mini-demo interactiva del ERP** embebida
 - Buscaminas y Tetris funcionales
 - 100% HTML/CSS/JS vanilla, sin dependencias
 
@@ -75,19 +80,21 @@ Mi carta de presentación, estilo MSN Messenger + Windows XP.
 <tr>
 <td width="50%">
 
-### 🛒 E-Commerce
-Tienda online con carrito, pagos, catálogo y panel administrativo.
+### 🕵️ Juego del Impostor
+Juego multijugador en el navegador, con salas en tiempo real.
 
-- Alta de productos, control de stock y pedidos
-- Panel admin completo
+- Partidas online con **Firebase**
+- Lógica de rondas, votaciones y roles
 
-`PHP` `SQL` `JavaScript`
+🔗 [Repositorio](https://github.com/CANARIOag/ImpostorGame)
+
+`JavaScript` `Firebase`
 
 </td>
 <td width="50%">
 
-### 📦 Sistema de Inventario
-ERP de escritorio para inventario y facturación.
+### 📦 Sistema de Inventario (escritorio)
+La primera versión de mi ERP, antes de pasarlo a la web.
 
 - **Python + Tkinter + SQL Server**
 - Trazabilidad unidad por unidad, sin duplicados posibles
@@ -101,33 +108,6 @@ ERP de escritorio para inventario y facturación.
 
 ---
 
-## 📊 Algunos números
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=CANARIOag&show_icons=true&theme=github_dark&count_private=true&hide_border=true&bg_color=0d1117&title_color=4d82f0&icon_color=e8a42e&text_color=c9d1d9" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=CANARIOag&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=4d82f0&text_color=c9d1d9" alt="langs" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=CANARIOag&theme=github-dark-blue&hide_border=true&background=0D1117&ring=4D82F0&fire=E8A42E&currStreakLabel=C9D1D9" alt="streak" width="72%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=CANARIOag&theme=github-compact&hide_border=true&bg_color=0d1117&color=4d82f0&line=e8a42e&point=ffffff&area=true&area_color=1f6feb" width="94%" alt="activity graph" />
-</div>
-
----
-
-## 📫 Contacto
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-CANARIOag-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CANARIOag)
-[![Portfolio](https://img.shields.io/badge/Portafolio-MSN%2FXP-1f57a0?style=for-the-badge&logo=githubpages&logoColor=white)](https://canarioag.github.io/portafolio/)
-[![Email](https://img.shields.io/badge/Email-ale_gabba%40hotmail.com-c14438?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ale_gabba@hotmail.com)
-
-</div>
-
 <div align="center">
 
 <!-- Snake contribuciones -->
@@ -137,8 +117,6 @@ ERP de escritorio para inventario y facturación.
   <img alt="github-snake" src="https://raw.githubusercontent.com/CANARIOag/CANARIOag/output/github-snake-dark.svg" width="100%" />
 </picture>
 
-</div>
+<i>Gracias por pasar. Si algo acá se rompe, seguramente lo arreglé a las 3 a.m. — un abrazo desde 🇦🇷</i>
 
-<div align="center">
-  <i>Gracias por pasar. Si algo acá se rompe, seguramente lo arreglé a las 3 a.m. — un abrazo desde 🇦🇷</i>
 </div>
